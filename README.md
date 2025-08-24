@@ -1,4 +1,4 @@
 # bkin
 *(pronounced "beacon")*
 
-Networking library, using the RakNet protocol
+Peer-to-peer networking library, using [RakNet](https://github.com/facebookarchive/RakNet)'s protocol
